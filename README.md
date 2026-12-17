@@ -30,7 +30,7 @@ Prazos, processos, clientes, WhatsApp, agenda e financeiro num lugar só, com o 
 
 <a href="./INSTALAR.md"><img src="https://img.shields.io/badge/%E2%AC%87%20Como%20instalar-1c2026?style=for-the-badge" alt="Como instalar" height="44" /></a>
 &nbsp;
-<a href="https://x.com/mongarde_"><img src="https://img.shields.io/badge/Seguir%20no%20X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Seguir @mongarde_ no X" height="44" /></a>
+<a href="https://x.com/mongarde"><img src="https://img.shields.io/badge/Seguir%20no%20X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Seguir @mongarde no X" height="44" /></a>
 
 <br /><br />
 
@@ -42,7 +42,7 @@ Prazos, processos, clientes, WhatsApp, agenda e financeiro num lugar só, com o 
 
 O Rito é grátis. O pedágio não custa nada: é seguir quem fez. Dentro do painel, a página **Pedágio** tem os mesmos botões.
 
-- [ ] [Seguir o @mongarde_ no X](https://x.com/mongarde_)
+- [ ] [Seguir o @mongarde no X](https://x.com/mongarde)
 - [ ] [Seguir o @ulyssesvercosa no X](https://x.com/ulyssesvercosa)
 - [ ] [Seguir o @_Anderson_kl no X](https://x.com/_Anderson_kl)
 - [ ] [Seguir o @FelipeMolenda no X](https://x.com/FelipeMolenda)
@@ -78,8 +78,8 @@ HTTPS, siga o **[INSTALAR.md](./INSTALAR.md)**.
 
 ## Atualizações
 
-- **11/12/2026 · Rito no ar pelo computador do escritório, sem VPS.** O `INSTALAR.md` ganhou a Opção B, com Cloudflare Tunnel: endereço próprio e HTTPS sem abrir porta no roteador. A instalação rápida também mostra as duas linhas do `.env` para o banco local. Feito por [@mongarde_](https://x.com/mongarde_).
-- **11/12/2026 · Instalação no servidor sobe de primeira e aviso claro no WhatsApp não oficial.** O `INSTALAR.md` agora cria o usuário do banco com `BYPASSRLS` (sem ele a API recusava as migrações na primeira subida), protege o `.env`, liga o modo produção com `RITO_URL_PUBLICA` e põe cabeçalhos de segurança no Caddy. No painel, os provedores de WhatsApp não oficiais avisam que o número pode ser bloqueado, recomendam a API oficial da Meta e deixam claro que o Rito não se responsabiliza pelo uso indevido do WhatsApp. Feito por [@mongarde_](https://x.com/mongarde_), a partir do relato de [marceloceccon](https://github.com/marceloceccon).
+- **11/12/2026 · Rito no ar pelo computador do escritório, sem VPS.** O `INSTALAR.md` ganhou a Opção B, com Cloudflare Tunnel: endereço próprio e HTTPS sem abrir porta no roteador. A instalação rápida também mostra as duas linhas do `.env` para o banco local. Feito por [@mongarde](https://x.com/mongarde).
+- **11/12/2026 · Instalação no servidor sobe de primeira e aviso claro no WhatsApp não oficial.** O `INSTALAR.md` agora cria o usuário do banco com `BYPASSRLS` (sem ele a API recusava as migrações na primeira subida), protege o `.env`, liga o modo produção com `RITO_URL_PUBLICA` e põe cabeçalhos de segurança no Caddy. No painel, os provedores de WhatsApp não oficiais avisam que o número pode ser bloqueado, recomendam a API oficial da Meta e deixam claro que o Rito não se responsabiliza pelo uso indevido do WhatsApp. Feito por [@mongarde](https://x.com/mongarde), a partir do relato de [marceloceccon](https://github.com/marceloceccon).
 - **10/12/2026 · Melhorias de leitura, celular e site do escritório.** Corrige contraste da bolha de resposta do WhatsApp no modo noturno, sobreposição do cartão de audiências do Radar no celular, acessibilidade do modal da Agenda e preservação de `?conta=` na política de privacidade da landing. Feito por [@lucashfelix47](https://x.com/lucashfelix47).
 - **10/12/2026 · Assistente Virtual no WhatsApp.** Atende quem ainda não é cliente: lê e entende cada mensagem antes de
   responder, nunca pergunta o que a pessoa já contou, pede os documentos do caso, classifica o contato e marca a reunião
@@ -318,7 +318,7 @@ Não sabe fazer? **Chame um profissional de infraestrutura ou segurança.** Dado
 
 ## Projeto
 
-O Rito nasceu de um desafio de [Matheus Mongarde](https://github.com/matheusmongarde) ([@mongarde_](https://x.com/mongarde_))
+O Rito nasceu de um desafio de [Matheus Mongarde](https://github.com/matheusmongarde) ([@mongarde](https://x.com/mongarde))
 no X, em 06/12/2026, e foi construído pela comunidade.
 
 ### Quem fez o Rito
